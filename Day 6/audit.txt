@@ -1,0 +1,4 @@
+Account Created: 101
+Deposited: 2000.0
+Withdrawn: 1000.0
+Failed Withdrawal: 8000.0
